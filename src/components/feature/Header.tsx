@@ -5,11 +5,9 @@ import { useState } from 'react';
 export default function Header() {
   const { t, i18n } = useTranslation('common');
   
-  // PC用ドロップダウンの状態
   const [showProductsMenu, setShowProductsMenu] = useState(false);
   const [showCompanyMenu, setShowCompanyMenu] = useState(false);
 
-  // スマホ用メニューの状態
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
   const [mobileCompanyOpen, setMobileCompanyOpen] = useState(false);
@@ -20,7 +18,6 @@ export default function Header() {
 
   const currentLanguage = i18n.language;
 
-  // リンククリック時にメニューを閉じるヘルパー関数
   const handleLinkClick = () => {
     setIsMobileMenuOpen(false);
     setMobileProductsOpen(false);
@@ -29,7 +26,6 @@ export default function Header() {
 
   return (
     <header className="bg-white shadow-sm sticky top-0 z-50">
-      {/* Language Switcher Bar - スマホでも表示し続けるか、必要ならここも調整可能 */}
       <div className="bg-gray-100 border-b border-gray-200 overflow-x-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-end items-center py-2 gap-2 sm:gap-4 min-w-max">
@@ -50,10 +46,8 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Main Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo */}
           <Link to="/" className="flex items-center gap-3 cursor-pointer" onClick={handleLinkClick}>
             <img src="https://www.komatsubane.com/img/icon01s.png" alt="Logo" className="w-10 h-10 sm:w-12 sm:h-12" />
             <div>
@@ -62,7 +56,7 @@ export default function Header() {
             </div>
           </Link>
 
-          {/* Desktop Navigation Menu (Large screens only) */}
+          {/* Desktop Navigation Menu */}
           <nav className="hidden lg:flex items-center gap-8">
             {/* Products Menu (Desktop) */}
             <div 
@@ -143,10 +137,6 @@ export default function Header() {
               )}
             </div>
 
-            <Link to="/blog" className="text-gray-700 hover:text-teal-600 font-medium text-sm cursor-pointer transition-colors">
-              {t('blog')}
-            </Link>
-
             <Link to="/contact" className="text-gray-700 hover:text-teal-600 font-medium text-sm cursor-pointer transition-colors">
               {t('contact')}
             </Link>
@@ -156,7 +146,7 @@ export default function Header() {
             </Link>
           </nav>
 
-          {/* Mobile Menu Button (Hamburger) */}
+          {/* Mobile Menu Button */}
           <div className="lg:hidden flex items-center">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -164,12 +154,10 @@ export default function Header() {
               aria-label="Toggle menu"
             >
               {isMobileMenuOpen ? (
-                // Close Icon
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
               ) : (
-                // Hamburger Icon
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
@@ -179,12 +167,12 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile Navigation Menu (Overlay) */}
+      {/* Mobile Navigation Menu */}
       {isMobileMenuOpen && (
         <div className="lg:hidden bg-white border-t border-gray-100 shadow-lg max-h-[80vh] overflow-y-auto">
           <div className="px-4 py-2 space-y-1">
             
-            {/* Mobile Products Section (Accordion) */}
+            {/* Mobile Products Section */}
             <div>
               <button
                 onClick={() => setMobileProductsOpen(!mobileProductsOpen)}
@@ -229,7 +217,7 @@ export default function Header() {
               )}
             </div>
 
-            {/* Mobile Company Section (Accordion) */}
+            {/* Mobile Company Section */}
             <div>
               <button
                 onClick={() => setMobileCompanyOpen(!mobileCompanyOpen)}
@@ -264,14 +252,6 @@ export default function Header() {
                 </div>
               )}
             </div>
-
-            <Link 
-              to="/blog" 
-              onClick={handleLinkClick} 
-              className="block px-3 py-3 text-base font-medium text-gray-700 hover:text-teal-600 hover:bg-gray-50 rounded-md"
-            >
-              {t('blog')}
-            </Link>
 
             <Link 
               to="/contact" 
