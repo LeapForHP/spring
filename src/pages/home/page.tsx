@@ -29,27 +29,38 @@ export default function Home() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative h-96 overflow-hidden">
+      <section className="relative h-[500px] overflow-hidden">
         <div className="absolute inset-0">
-          <img 
-            src="https://www.komatsubane.com/cms2024/wp-content/uploads/2023/11/bnr01-1100x290.png" 
-            alt="Hero" 
+          <img
+            src="/images/hero.png"
+            alt="Hero"
             className="w-full h-full object-cover"
           />
         </div>
-       
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+        <div className="absolute inset-0 flex items-end pb-16 px-8 sm:px-16">
+          <div>
+            <h1 className="text-3xl sm:text-4xl font-bold text-white drop-shadow-lg tracking-wide mb-3">
+              {t('common:heroTagline')}
+            </h1>
+            <p className="text-base sm:text-lg text-white/90 drop-shadow font-medium">
+              {t('common:heroSubtitle')}
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* Products Section */}
       <section id="products" className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3 mb-12">
-            <i className="ri-settings-3-line text-3xl text-teal-600"></i>
+          <div className="flex items-center gap-4 mb-12">
+            <div className="w-1 h-8 bg-teal-500 rounded-full" />
             <h2 className="text-3xl font-bold text-gray-900">{t('common:productInfo')}</h2>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Link to="/products/torsion-spring" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow cursor-pointer">
+            <Link to="/products/torsion-spring" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-200 cursor-pointer group">
+              <div className="h-1 bg-teal-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left" />
               <div className="p-6 flex flex-col items-center text-center">
                 <img src="https://www.komatsubane.com/img/01_img01.png" alt="Torsion Spring" className="w-24 h-24 object-contain mb-4" />
                 <h3 className="font-bold text-lg mb-2">{t('common:torsionSpring')}</h3>
@@ -57,7 +68,8 @@ export default function Home() {
               </div>
             </Link>
 
-            <Link to="/products/compression-spring" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow cursor-pointer">
+            <Link to="/products/compression-spring" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-200 cursor-pointer group">
+              <div className="h-1 bg-teal-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left" />
               <div className="p-6 flex flex-col items-center text-center">
                 <img src="https://www.komatsubane.com/img/01_img02.png" alt="Compression Spring" className="w-24 h-24 object-contain mb-4" />
                 <h3 className="font-bold text-lg mb-2">{t('common:compressionSpring')}</h3>
@@ -65,7 +77,8 @@ export default function Home() {
               </div>
             </Link>
 
-            <Link to="/products/tension-spring" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow cursor-pointer">
+            <Link to="/products/tension-spring" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-200 cursor-pointer group">
+              <div className="h-1 bg-teal-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left" />
               <div className="p-6 flex flex-col items-center text-center">
                 <img src="https://www.komatsubane.com/img/01_img03.png" alt="Tension Spring" className="w-24 h-24 object-contain mb-4" />
                 <h3 className="font-bold text-lg mb-2">{t('common:tensionSpring')}</h3>
@@ -73,7 +86,8 @@ export default function Home() {
               </div>
             </Link>
 
-            <Link to="/products/wire-forming" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow cursor-pointer">
+            <Link to="/products/wire-forming" className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02] transition-all duration-200 cursor-pointer group">
+              <div className="h-1 bg-teal-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-200 origin-left" />
               <div className="p-6 flex flex-col items-center text-center">
                 <img src="https://www.komatsubane.com/img/01_img04.png" alt="Wire Forming" className="w-24 h-24 object-contain mb-4" />
                 <h3 className="font-bold text-lg mb-2">{t('common:wireForming')}</h3>
@@ -88,8 +102,8 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center mb-8">
-            <div className="flex items-center gap-3">
-              <i className="ri-notification-3-line text-3xl text-teal-600"></i>
+            <div className="flex items-center gap-4">
+              <div className="w-1 h-8 bg-teal-500 rounded-full" />
               <h2 className="text-3xl font-bold text-gray-900">{t('common:news')}</h2>
             </div>
             <a href="#news" className="bg-teal-500 hover:bg-teal-600 text-white px-6 py-2 rounded text-sm font-medium transition-colors whitespace-nowrap cursor-pointer">
@@ -97,16 +111,15 @@ export default function Home() {
             </a>
           </div>
 
-          <div className="space-y-4">
+          <div className="space-y-2">
             {newsItems.map((item, index) => (
-              <div key={index} className="border-b border-gray-200 pb-4 hover:bg-gray-50 p-4 rounded cursor-pointer transition-colors">
-                <div className="flex flex-col md:flex-row md:items-start gap-4">
-                  <span className="text-sm text-gray-600 whitespace-nowrap">{item.date}</span>
-                  <div className="flex-1">
-                    <h3 className="font-bold text-gray-900 mb-2">{item.title}</h3>
-                    <p className="text-sm text-gray-600">{item.content}</p>
-                  </div>
+              <div key={index} className="flex items-center gap-4 p-4 rounded-lg hover:bg-gray-50 transition-colors cursor-pointer group border-b border-gray-100">
+                <span className="text-xs font-medium text-teal-700 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full whitespace-nowrap">{item.date}</span>
+                <div className="flex-1 min-w-0">
+                  <h3 className="font-bold text-gray-900 truncate">{item.title}</h3>
+                  <p className="text-sm text-gray-500 truncate">{item.content}</p>
                 </div>
+                <i className="ri-arrow-right-line text-gray-300 group-hover:text-teal-500 transition-colors flex-shrink-0"></i>
               </div>
             ))}
           </div>
@@ -116,15 +129,15 @@ export default function Home() {
       {/* Company Info Cards */}
       <section id="company" className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3 mb-12">
-            <i className="ri-building-line text-3xl text-teal-600"></i>
+          <div className="flex items-center gap-4 mb-12">
+            <div className="w-1 h-8 bg-teal-500 rounded-full" />
             <h2 className="text-3xl font-bold text-gray-900">{t('common:companyProfile')}</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Link to="/products" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer group">
-              <img src="https://www.komatsubane.com/cms2024/wp-content/uploads/2023/11/01_img05.png" alt="Product Information" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-teal-600/80 flex items-center justify-center">
+            <Link to="/products" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
+              <img src="/images/product.png" alt="Product Information" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+              <div className="absolute inset-0 bg-teal-600/80 group-hover:bg-teal-700/85 transition-colors duration-300 flex items-center justify-center">
                 <div className="text-center text-white">
                   <h3 className="text-xl font-bold mb-2">{t('common:productInfo')}</h3>
                   <p className="text-sm">Product Information</p>
@@ -132,9 +145,9 @@ export default function Home() {
               </div>
             </Link>
 
-            <a href="#company" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer group">
-              <img src="https://www.komatsubane.com/cms2024/wp-content/uploads/2023/11/01_img06.png" alt="Company Profile" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-teal-600/80 flex items-center justify-center">
+            <a href="#company" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
+              <img src="/images/company.png" alt="Company Profile" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+              <div className="absolute inset-0 bg-teal-600/80 group-hover:bg-teal-700/85 transition-colors duration-300 flex items-center justify-center">
                 <div className="text-center text-white">
                   <h3 className="text-xl font-bold mb-2">{t('common:companyProfile')}</h3>
                   <p className="text-sm">Company Profile</p>
@@ -142,9 +155,9 @@ export default function Home() {
               </div>
             </a>
 
-            <a href="#recruit" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer group">
-              <img src="https://www.komatsubane.com/cms2024/wp-content/uploads/2023/11/01_img07.png" alt="Recruit" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-teal-600/80 flex items-center justify-center">
+            <a href="#recruit" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
+              <img src="/images/hiring.png" alt="Recruit" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+              <div className="absolute inset-0 bg-teal-600/80 group-hover:bg-teal-700/85 transition-colors duration-300 flex items-center justify-center">
                 <div className="text-center text-white">
                   <h3 className="text-xl font-bold mb-2">{t('common:recruit')}</h3>
                   <p className="text-sm">Job Information</p>
@@ -152,9 +165,9 @@ export default function Home() {
               </div>
             </a>
 
-            <a href="#contact" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer group">
-              <img src="https://www.komatsubane.com/cms2024/wp-content/uploads/2023/11/01_img08.png" alt="Contact" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-teal-600/80 flex items-center justify-center">
+            <a href="#contact" className="relative h-64 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer group">
+              <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80" alt="Contact" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+              <div className="absolute inset-0 bg-teal-600/80 group-hover:bg-teal-700/85 transition-colors duration-300 flex items-center justify-center">
                 <div className="text-center text-white">
                   <h3 className="text-xl font-bold mb-2">{t('common:contact')}</h3>
                   <p className="text-sm">Contact</p>
@@ -168,23 +181,29 @@ export default function Home() {
       {/* Registrations Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-3 mb-12">
-            <i className="ri-award-line text-3xl text-teal-600"></i>
+          <div className="flex items-center gap-4 mb-12">
+            <div className="w-1 h-8 bg-teal-500 rounded-full" />
             <h2 className="text-3xl font-bold text-gray-900">{t('common:registrations')}</h2>
           </div>
 
-          <div className="flex flex-wrap justify-center items-center gap-8">
-            <img src="https://www.komatsubane.com/img/bnr11.png" alt="大田区優工場" className="h-16 object-contain" />
-            <img src="https://www.komatsubane.com/img/bnr12.png" alt="地域未来牽引企業" className="h-16 object-contain" />
-            <img src="https://www.komatsubane.com/img/bnr13.png" alt="優良申告法人" className="h-16 object-contain" />
-            <img src="https://www.komatsubane.com/img/bnr14_1.png" alt="INDUSTRIAL JP" className="h-16 object-contain" />
-            <img src="https://www.komatsubane.com/img/bnr15_2.png" alt="ASMR" className="h-16 object-contain" />
+          <div className="flex flex-wrap justify-center items-center gap-6">
+            {[
+              { src: "https://www.komatsubane.com/img/bnr11.png", alt: "大田区優工場" },
+              { src: "https://www.komatsubane.com/img/bnr12.png", alt: "地域未来牽引企業" },
+              { src: "https://www.komatsubane.com/img/bnr13.png", alt: "優良申告法人" },
+              { src: "https://www.komatsubane.com/img/bnr14_1.png", alt: "INDUSTRIAL JP" },
+              { src: "https://www.komatsubane.com/img/bnr15_2.png", alt: "ASMR" },
+            ].map((logo) => (
+              <div key={logo.alt} className="flex items-center justify-center p-4 bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <img src={logo.src} alt={logo.alt} className="h-16 object-contain" />
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-12">
+      <footer className="bg-gray-900 text-white py-12 border-t-4 border-teal-500">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div>
@@ -247,7 +266,7 @@ export default function Home() {
       {/* Scroll to Top Button */}
       <button
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        className="fixed bottom-8 right-8 w-14 h-14 bg-gray-800 hover:bg-gray-700 text-white rounded-full shadow-lg flex items-center justify-center cursor-pointer transition-colors z-50"
+        className="fixed bottom-8 right-8 w-14 h-14 bg-teal-500 hover:bg-teal-600 text-white rounded-full shadow-lg flex items-center justify-center cursor-pointer transition-colors z-50"
         aria-label="Scroll to top"
       >
         <i className="ri-arrow-up-line text-2xl"></i>

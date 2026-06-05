@@ -1,0 +1,319 @@
+{
+  "name": "【本番】小松ばね様Leap公開用",
+  "files": [
+    "tsconfig.node.json",
+    "index.html",
+    "tsconfig.app.json",
+    "project.json",
+    "postcss.config.ts",
+    "README.md",
+    "tailwind.config.ts",
+    "package-lock.json",
+    "package.json",
+    "vite-env.d.ts",
+    "tsconfig.json",
+    "vite.config.ts",
+    "wrangler.toml",
+    "auto-imports.d.ts",
+    "src/App.tsx",
+    "src/main.tsx",
+    "src/index.css",
+    "src/router/config.tsx",
+    "src/router/index.ts",
+    "src/pages/NotFound.tsx",
+    "src/pages/company/overview/page.tsx",
+    "src/pages/company/history/page.tsx",
+    "src/pages/company/message/page.tsx",
+    "src/pages/company/office/page.tsx",
+    "src/pages/company/csr/page.tsx",
+    "src/pages/features/page.tsx",
+    "src/pages/products/page.tsx",
+    "src/pages/products/micro-spring/page.tsx",
+    "src/pages/products/other-products/page.tsx",
+    "src/pages/products/compression-spring/page.tsx",
+    "src/pages/products/torsion-spring/page.tsx",
+    "src/pages/products/tension-spring/page.tsx",
+    "src/pages/products/wire-forming/page.tsx",
+    "src/pages/contact/page.tsx",
+    "src/pages/recruit/page.tsx",
+    "src/pages/home/page.tsx",
+    "src/i18n/index.ts",
+    "src/i18n/local/index.ts",
+    "src/i18n/local/en/blog.ts",
+    "src/i18n/local/en/common.ts",
+    "src/i18n/local/zh-TW/blog.ts",
+    "src/i18n/local/zh-TW/common.ts",
+    "src/i18n/local/zh/blog.ts",
+    "src/i18n/local/zh/common.ts",
+    "src/i18n/local/ja/blog.ts",
+    "src/i18n/local/ja/common.ts",
+    "src/components/LanguageSwitcher.tsx",
+    "src/components/feature/Footer.tsx",
+    "src/components/feature/Header.tsx",
+    "functions/api/contact.js",
+    "public/images/hero.png",
+    "public/images/product.png",
+    "public/images/hiring.png",
+    "public/images/company.png",
+    "dist/index.html",
+    "dist/assets/index-CfjhjmoV.css",
+    "dist/assets/index-D0GyghjZ.js",
+    "dist/assets/index-D0GyghjZ.js.map",
+    "dist/images/hero.png",
+    "dist/images/product.png",
+    "dist/images/hiring.png",
+    "dist/images/company.png"
+  ],
+  "structure": {
+    "tsconfig.node.json": {
+      "size": 630,
+      "type": "application/json"
+    },
+    "index.html": {
+      "size": 1435,
+      "type": "text/html"
+    },
+    "tsconfig.app.json": {
+      "size": 719,
+      "type": "application/json"
+    },
+    "project.json": {
+      "size": 8204,
+      "type": "application/json"
+    },
+    "postcss.config.ts": {
+      "size": 88,
+      "type": "application/typescript"
+    },
+    "README.md": {
+      "size": 2312,
+      "type": "text/markdown"
+    },
+    "tailwind.config.ts": {
+      "size": 199,
+      "type": "application/typescript"
+    },
+    "package-lock.json": {
+      "size": 211188,
+      "type": "application/json"
+    },
+    "package.json": {
+      "size": 1105,
+      "type": "application/json"
+    },
+    "vite-env.d.ts": {
+      "size": 37,
+      "type": "application/typescript"
+    },
+    "tsconfig.json": {
+      "size": 119,
+      "type": "application/json"
+    },
+    "vite.config.ts": {
+      "size": 1729,
+      "type": "application/typescript"
+    },
+    "wrangler.toml": {
+      "size": 293,
+      "type": "application/octet-stream"
+    },
+    "auto-imports.d.ts": {
+      "size": 2274,
+      "type": "application/typescript"
+    },
+    "src/App.tsx": {
+      "size": 358,
+      "type": "application/typescript"
+    },
+    "src/main.tsx": {
+      "size": 246,
+      "type": "application/typescript"
+    },
+    "src/index.css": {
+      "size": 133,
+      "type": "text/css"
+    },
+    "src/router/config.tsx": {
+      "size": 2211,
+      "type": "application/typescript"
+    },
+    "src/router/index.ts": {
+      "size": 709,
+      "type": "application/typescript"
+    },
+    "src/pages/NotFound.tsx": {
+      "size": 456,
+      "type": "application/typescript"
+    },
+    "src/pages/company/overview/page.tsx": {
+      "size": 5421,
+      "type": "application/typescript"
+    },
+    "src/pages/company/history/page.tsx": {
+      "size": 12854,
+      "type": "application/typescript"
+    },
+    "src/pages/company/message/page.tsx": {
+      "size": 3436,
+      "type": "application/typescript"
+    },
+    "src/pages/company/office/page.tsx": {
+      "size": 9975,
+      "type": "application/typescript"
+    },
+    "src/pages/company/csr/page.tsx": {
+      "size": 7357,
+      "type": "application/typescript"
+    },
+    "src/pages/features/page.tsx": {
+      "size": 5180,
+      "type": "application/typescript"
+    },
+    "src/pages/products/page.tsx": {
+      "size": 16028,
+      "type": "application/typescript"
+    },
+    "src/pages/products/micro-spring/page.tsx": {
+      "size": 15279,
+      "type": "application/typescript"
+    },
+    "src/pages/products/other-products/page.tsx": {
+      "size": 17010,
+      "type": "application/typescript"
+    },
+    "src/pages/products/compression-spring/page.tsx": {
+      "size": 8219,
+      "type": "application/typescript"
+    },
+    "src/pages/products/torsion-spring/page.tsx": {
+      "size": 7273,
+      "type": "application/typescript"
+    },
+    "src/pages/products/tension-spring/page.tsx": {
+      "size": 8382,
+      "type": "application/typescript"
+    },
+    "src/pages/products/wire-forming/page.tsx": {
+      "size": 11817,
+      "type": "application/typescript"
+    },
+    "src/pages/contact/page.tsx": {
+      "size": 12588,
+      "type": "application/typescript"
+    },
+    "src/pages/recruit/page.tsx": {
+      "size": 19007,
+      "type": "application/typescript"
+    },
+    "src/pages/home/page.tsx": {
+      "size": 15880,
+      "type": "application/typescript"
+    },
+    "src/i18n/index.ts": {
+      "size": 495,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/index.ts": {
+      "size": 658,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/en/blog.ts": {
+      "size": 582,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/en/common.ts": {
+      "size": 34006,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/zh-TW/blog.ts": {
+      "size": 596,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/zh-TW/common.ts": {
+      "size": 31808,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/zh/blog.ts": {
+      "size": 587,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/zh/common.ts": {
+      "size": 29157,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/ja/blog.ts": {
+      "size": 692,
+      "type": "application/typescript"
+    },
+    "src/i18n/local/ja/common.ts": {
+      "size": 35187,
+      "type": "application/typescript"
+    },
+    "src/components/LanguageSwitcher.tsx": {
+      "size": 2251,
+      "type": "application/typescript"
+    },
+    "src/components/feature/Footer.tsx": {
+      "size": 2097,
+      "type": "application/typescript"
+    },
+    "src/components/feature/Header.tsx": {
+      "size": 13497,
+      "type": "application/typescript"
+    },
+    "functions/api/contact.js": {
+      "size": 9227,
+      "type": "application/javascript"
+    },
+    "public/images/hero.png": {
+      "size": 1740233,
+      "type": "image/png"
+    },
+    "public/images/product.png": {
+      "size": 243325,
+      "type": "image/png"
+    },
+    "public/images/hiring.png": {
+      "size": 257340,
+      "type": "image/png"
+    },
+    "public/images/company.png": {
+      "size": 26675,
+      "type": "image/png"
+    },
+    "dist/index.html": {
+      "size": 1533,
+      "type": "text/html"
+    },
+    "dist/assets/index-CfjhjmoV.css": {
+      "size": 29489,
+      "type": "text/css"
+    },
+    "dist/assets/index-D0GyghjZ.js": {
+      "size": 550772,
+      "type": "application/javascript"
+    },
+    "dist/assets/index-D0GyghjZ.js.map": {
+      "size": 1977017,
+      "type": "application/octet-stream"
+    },
+    "dist/images/hero.png": {
+      "size": 1740233,
+      "type": "image/png"
+    },
+    "dist/images/product.png": {
+      "size": 243325,
+      "type": "image/png"
+    },
+    "dist/images/hiring.png": {
+      "size": 257340,
+      "type": "image/png"
+    },
+    "dist/images/company.png": {
+      "size": 26675,
+      "type": "image/png"
+    }
+  },
+  "updated_at": "2026-06-04T07:21:25.000Z",
+  "source": "manual_update"
+}

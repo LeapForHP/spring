@@ -2,6 +2,8 @@ export const common = {
   companyName: 'Komatsu Spring Industrial Co., Ltd.',
   companyNameEn: 'Komatsu Spring Industrial Co., Ltd.',
   slogan: 'Delicate Design & Reliable Quality',
+  heroTagline: 'The Spring Specialist, Chosen for Quality',
+  heroSubtitle: 'Custom spring manufacturing tailored to your exact requirements',
   productInfo: 'Products & Applications',
   companyProfile: 'Company Profile',
   blog: 'Blog',

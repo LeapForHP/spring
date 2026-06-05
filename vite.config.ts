@@ -9,9 +9,6 @@ const isProd = process.env.NODE_ENV === 'production'
 const base = '/';
 // https://vite.dev/config/
 export default defineConfig({
-  define: {
-    __BASE_PATH__: JSON.stringify(base),
-  },
   plugins: [
     react(),
     AutoImport({
@@ -67,7 +64,7 @@ export default defineConfig({
   base,
   build: {
     sourcemap: true,
-    outDir: "docs",
+    outDir: "dist",
   },
   resolve: {
     alias: {

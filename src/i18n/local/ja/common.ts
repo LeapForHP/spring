@@ -2,6 +2,8 @@ export const common = {
   companyName: '小松ばね工業株式会社',
   companyNameEn: 'Komatsu Spring Industrial Co., Ltd.',
   slogan: 'きめ細かな発想',
+  heroTagline: '品質で選ばれる、ばねの専門家',
+  heroSubtitle: '精密ばねの受注生産を通じて、お客様のニーズに応えます',
   productInfo: '製品紹介',
   companyProfile: '会社紹介',
   blog: 'ブログ',

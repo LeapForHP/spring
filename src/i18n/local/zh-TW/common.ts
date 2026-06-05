@@ -2,6 +2,8 @@ export const common = {
     companyName: '小松彈簧工業株式會社',
     companyNameEn: 'Komatsu Spring Industrial Co., Ltd.',
     slogan: '精細的構思',
+    heroTagline: '以品質取勝的彈簧專家',
+    heroSubtitle: '透過精密彈簧的訂單生產，滿足客戶的每一項需求',
     productInfo: '產品介紹',
     companyProfile: '公司介紹',
     blog: '部落格',
